@@ -1,6 +1,9 @@
+
 # Fiction catalogue: Nabal Kishore Pande and Mahak
 
 This site presents fiction by Nabal Kishore Pande and Mahak, with links to retailer listings and free reader resources.
+
+Website: https://publishing-website-e8re.netlify.app/
 
 ## Authors
 - Nabal Kishore Pande: psychological suspense, psychological crime thrillers and paranormal romance.
@@ -16,7 +19,7 @@ This site presents fiction by Nabal Kishore Pande and Mahak, with links to retai
 - Page count: 312
 - Genre: Psychological suspense
 - Barnes & Noble: https://www.barnesandnoble.com/w/the-marriage-photograph-nabal-kishore-pande/1152091331?ean=9789334597325
-- Site page: /books/the-marriage-photograph.html
+- Site page: https://publishing-website-e8re.netlify.app/books/the-marriage-photograph.html
 - Additional eBook ISBN-13: 9783695268849
 - eBook listing: https://www.barnesandnoble.com/w/the-marriage-photograph-pande-nabal-kishore/1151906919?ean=9783695268849
 
@@ -28,7 +31,7 @@ This site presents fiction by Nabal Kishore Pande and Mahak, with links to retai
 - Page count: Not confirmed in supplied catalogue
 - Genre: Psychological suspense
 - Barnes & Noble: https://www.barnesandnoble.com/w/shadows-of-deceit-pande-nabal-kishore/1151906911?ean=9783695268825
-- Site page: /books/shadows-of-deceit.html
+- Site page: https://publishing-website-e8re.netlify.app/books/shadows-of-deceit.html
 
 ### Echoes of Truth
 - Author: Nabal Kishore Pande
@@ -38,7 +41,7 @@ This site presents fiction by Nabal Kishore Pande and Mahak, with links to retai
 - Page count: Not confirmed in supplied catalogue
 - Genre: Psychological suspense
 - Barnes & Noble: https://www.barnesandnoble.com/w/echoes-of-truth-pande-nabal-kishore/1151906810?ean=9783695268832
-- Site page: /books/echoes-of-truth.html
+- Site page: https://publishing-website-e8re.netlify.app/books/echoes-of-truth.html
 
 ### FILE_NOT_FOUND: An Identity Collapse Simulation
 - Author: Mahak
@@ -48,7 +51,7 @@ This site presents fiction by Nabal Kishore Pande and Mahak, with links to retai
 - Page count: 164
 - Genre: Psychological horror
 - Barnes & Noble: https://www.barnesandnoble.com/w/filenotfound-mahak/1148029883?ean=9798231349791
-- Site page: /books/file-not-found.html
+- Site page: https://publishing-website-e8re.netlify.app/books/file-not-found.html
 
 ### Welcome to the Reflection That Knows Your Name
 - Author: Mahak
@@ -58,7 +61,7 @@ This site presents fiction by Nabal Kishore Pande and Mahak, with links to retai
 - Page count: 108
 - Genre: Psychological horror
 - Barnes & Noble: https://www.barnesandnoble.com/w/welcome-to-the-reflection-that-knows-your-name-mahak/1149579655?ean=9798231931880
-- Site page: /books/welcome-to-the-reflection.html
+- Site page: https://publishing-website-e8re.netlify.app/books/welcome-to-the-reflection.html
 
 ### Moonlit Bonds
 - Author: Nabal Kishore Pande
@@ -68,12 +71,12 @@ This site presents fiction by Nabal Kishore Pande and Mahak, with links to retai
 - Page count: 91
 - Genre: Paranormal romance
 - Barnes & Noble: https://www.barnesandnoble.com/w/moonlit-bonds-pande-nabal-kishore/1151819046?ean=9783695209996
-- Site page: /books/moonlit-bonds.html
+- Site page: https://publishing-website-e8re.netlify.app/books/moonlit-bonds.html
 
 ## Free reader resource
 - Look Beyond the Frame: a 13-page spoiler-free companion to The Marriage Photograph.
-- Download: /assets/pdf/look-beyond-the-frame.pdf
-- Landing page: /free/look-beyond-the-frame.html
+- Download: https://publishing-website-e8re.netlify.app/assets/pdf/look-beyond-the-frame.pdf
+- Landing page: https://publishing-website-e8re.netlify.app/free/look-beyond-the-frame.html
 
 ## Important note
-Retailer availability, prices and formats can change. Missing bibliographic details are not inferred. The sitemap uses a temporary domain placeholder and must be updated before launch.
+Retailer availability, prices and formats can change. Missing bibliographic details are not inferred. The sitemap is available at https://publishing-website-e8re.netlify.app/sitemap.xml.
