@@ -1,0 +1,79 @@
+# Fiction catalogue: Nabal Kishore Pande and Mahak
+
+This site presents fiction by Nabal Kishore Pande and Mahak, with links to retailer listings and free reader resources.
+
+## Authors
+- Nabal Kishore Pande: psychological suspense, psychological crime thrillers and paranormal romance.
+- Mahak: psychological horror and digital identity fiction.
+
+## Books
+
+### The Marriage Photograph
+- Author: Nabal Kishore Pande
+- ISBN-13: 9789334597325
+- Series: The Hidden Lives Collection
+- Publication date: 2026-11-13
+- Page count: 312
+- Genre: Psychological suspense
+- Barnes & Noble: https://www.barnesandnoble.com/w/the-marriage-photograph-nabal-kishore-pande/1152091331?ean=9789334597325
+- Site page: /books/the-marriage-photograph.html
+- Additional eBook ISBN-13: 9783695268849
+- eBook listing: https://www.barnesandnoble.com/w/the-marriage-photograph-pande-nabal-kishore/1151906919?ean=9783695268849
+
+### Shadows of Deceit
+- Author: Nabal Kishore Pande
+- ISBN-13: 9783695268825
+- Series: Lethal Illusion
+- Publication date: 2026-11-05
+- Page count: Not confirmed in supplied catalogue
+- Genre: Psychological suspense
+- Barnes & Noble: https://www.barnesandnoble.com/w/shadows-of-deceit-pande-nabal-kishore/1151906911?ean=9783695268825
+- Site page: /books/shadows-of-deceit.html
+
+### Echoes of Truth
+- Author: Nabal Kishore Pande
+- ISBN-13: 9783695268832
+- Series: Lethal Illusion
+- Publication date: 2026-11-05
+- Page count: Not confirmed in supplied catalogue
+- Genre: Psychological suspense
+- Barnes & Noble: https://www.barnesandnoble.com/w/echoes-of-truth-pande-nabal-kishore/1151906810?ean=9783695268832
+- Site page: /books/echoes-of-truth.html
+
+### FILE_NOT_FOUND: An Identity Collapse Simulation
+- Author: Mahak
+- ISBN-13: 9798231349791
+- Series: Softcult
+- Publication date: 2025-08-09
+- Page count: 164
+- Genre: Psychological horror
+- Barnes & Noble: https://www.barnesandnoble.com/w/filenotfound-mahak/1148029883?ean=9798231349791
+- Site page: /books/file-not-found.html
+
+### Welcome to the Reflection That Knows Your Name
+- Author: Mahak
+- ISBN-13: 9798231931880
+- Series: Not specified
+- Publication date: 2025-07-04
+- Page count: 108
+- Genre: Psychological horror
+- Barnes & Noble: https://www.barnesandnoble.com/w/welcome-to-the-reflection-that-knows-your-name-mahak/1149579655?ean=9798231931880
+- Site page: /books/welcome-to-the-reflection.html
+
+### Moonlit Bonds
+- Author: Nabal Kishore Pande
+- ISBN-13: 9783695209996
+- Series: Not specified
+- Publication date: 2024-12-14
+- Page count: 91
+- Genre: Paranormal romance
+- Barnes & Noble: https://www.barnesandnoble.com/w/moonlit-bonds-pande-nabal-kishore/1151819046?ean=9783695209996
+- Site page: /books/moonlit-bonds.html
+
+## Free reader resource
+- Look Beyond the Frame: a 13-page spoiler-free companion to The Marriage Photograph.
+- Download: /assets/pdf/look-beyond-the-frame.pdf
+- Landing page: /free/look-beyond-the-frame.html
+
+## Important note
+Retailer availability, prices and formats can change. Missing bibliographic details are not inferred. The sitemap uses a temporary domain placeholder and must be updated before launch.
